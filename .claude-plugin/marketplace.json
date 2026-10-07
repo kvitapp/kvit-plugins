@@ -13,7 +13,7 @@
       "name": "whats-next",
       "displayName": "What's Next",
       "source": "./plugins/whats-next",
-      "description": "Ends a working turn with a short report and a card of next steps you pick with one key, so you never type \"what's next\" again.",
+      "description": "When Claude's reply changed something, it ends with a short report and a card of next steps you pick with one key, so you never type \"what's next\" again.",
       "category": "productivity",
       "keywords": [
         "hooks",

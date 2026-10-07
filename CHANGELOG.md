@@ -5,6 +5,19 @@ Every version of the What's Next plugin, newest first. The version is the
 also what `claude plugin update` compares against to decide whether a machine
 needs new files.
 
+## 0.7.1 — 2026-10-07
+
+**The description says "reply" instead of "working turn".** It now reads "When
+Claude's reply changed something, it ends with a short report and a card of
+next steps you pick with one key, so you never type "what's next" again.", in
+both `plugin.json` and the marketplace entry. The README has explained the plugin
+in terms of replies since 2026-09-22, and the description is what plugin
+directories show, so the two now use the same word.
+
+Installed copies also pick up the `homepage` link to the launch post, which
+changed in `plugin.json` on 2026-09-22 without a version bump. The plugin's
+behaviour is unchanged.
+
 ## 0.7.0 — 2026-09-22
 
 **Gemini CLI support is removed too, and the plugin is a Claude Code plugin
