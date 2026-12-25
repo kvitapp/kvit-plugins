@@ -5,6 +5,18 @@ Every version of the What's Next plugin, newest first. The version is the
 also what `claude plugin update` compares against to decide whether a machine
 needs new files.
 
+## 0.7.2 — 2026-12-25
+
+**Prepared for Claude's plugin directory.** `plugin.json` now carries a display
+name, an icon, and links for support, documentation and privacy. The plugin
+folder has its own copy of the README, so the installed copy includes it.
+
+**The README says what the plugin reads and keeps.** New sections list the files
+it reads and writes and how to clear or switch off the history, give a few
+prompts to try, and say where to report a problem.
+
+The plugin's behaviour is unchanged.
+
 ## 0.7.1 — 2026-10-07
 
 **The description says "reply" instead of "working turn".** It now reads "When

@@ -1,6 +1,7 @@
 {
   "name": "whats-next",
-  "version": "0.7.1",
+  "displayName": "What's Next",
+  "version": "0.7.2",
   "description": "When Claude's reply changed something, it ends with a short report and a card of next steps you pick with one key, so you never type \"what's next\" again.",
   "author": {
     "name": "kvit",
@@ -8,6 +9,10 @@
   },
   "homepage": "https://blog.kvit.app/posts/ending-a-turn-with-a-choice/",
   "repository": "https://github.com/kvitapp/kvit-plugins",
+  "supportUrl": "https://github.com/kvitapp/kvit-plugins/issues",
+  "documentationUrl": "https://github.com/kvitapp/kvit-plugins#readme",
+  "privacyPolicyUrl": "https://github.com/kvitapp/kvit-plugins/blob/main/plugins/whats-next/README.md#what-it-reads-and-keeps",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "hooks",

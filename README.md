@@ -85,6 +85,29 @@ answer that does not belong to any one agent:
 { "REPORT_GATE": "off" }
 ```
 
+## What it reads and keeps
+
+Everything stays on your computer. The plugin makes no network requests.
+
+- **At the start of a session** it gives Claude the instructions in `output-styles/report.md`.
+- **When a reply ends** it reads the current session's transcript, the file Claude Code already keeps under `~/.claude/projects/`, to see whether the reply changed anything and how it ended. If the card is missing, it sends Claude back to add it, at most twice per message unless you change `REPORT_GATE_MAX_BLOCKS`.
+- **As a reply is drawn** it looks at the text to put a ✓ or · beside the check and no-follow-up lines. Only the screen changes, and nothing is saved.
+- **To find its switches** it reads Claude Code's `settings.json` and `settings.local.json` files, in `.claude` in your project, the folders above it and your home folder, and `~/.whats-next/config.json`.
+- **After each report** it adds one line to `~/.whats-next/reports/<project>.jsonl`: the time, session id, folder, git branch, headline, check line, closing text (up to 4,000 characters), the question and your answer. `/report history` reads this file.
+- **In your temp folder** it keeps a small count of how many times a message was sent back.
+
+Nothing is deleted automatically. Delete `~/.whats-next/reports` to clear the history, and `~/.claude/reports` too if you used a version before 0.3.0, which kept it there. `REPORT_GATE=off` stops the instructions, the checking and any new history. `REPORT_CARD_DISPLAY=off` stops the screen marks. `/report` still reads the transcript or the history when you run it.
+
+## Try it
+
+- "Fix the failing test in this project." The reply ends with a card such as Commit, Changelog too, Stop here.
+- "Rename this function everywhere and run the tests." The reply ends with what changed, how it was checked, and a card.
+- `/report` reprints the last report and card. `/report history` lists earlier ones.
+
+## Help
+
+Report a bug or a security problem at https://github.com/kvitapp/kvit-plugins/issues.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
